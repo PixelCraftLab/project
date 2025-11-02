@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-style: italic;
+    background: skyblue;
+    color: #333;
+
+
+}
+
+header {
+
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    letter-spacing: 2px;
+    box-shadow: black 0px 4px 15px;
+    border: solid 3px #222;
+    border-radius: 15px;
+
+
+}
+
+header h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-shadow: 1px 2px 3px black;
+    color: black;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: black;
+
+}
+
+nav {
+    background: #fff;
+    height: 40px;
+    text-align: center;
+    padding: 9px;
+    border-top-left-radius: 39px;
+    border-bottom-right-radius: 39px;
+    box-shadow: 0px 0px 5px black
+
+}
+
+nav a {
+
+
+    padding: 5px 25px;
+    font-size: large;
+
+}
+
+nav a:hover {
+
+    background: navy;
+    color: white;
+    border-radius: 50px;
+}
+
+section {
+    padding: 60px;
+
+
+}
+
+section h2 {
+    color: black;
+    margin-bottom: 20px;
+    font-size: 30px;
+    text-decoration: underline;
+    text-align: center;
+
+}
+
+section p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+#about {
+    background: white;
+    border-radius: 20px;
+    margin: 20px ;
+    padding: 40px;
+    box-shadow: 0px 5px 20px black;
+}
+#about h2 {
+    text-shadow: skyblue 2px 2px 2px;
+}
+
+#team {
+    background: whitesmoke;
+}
+#team h2 {
+    text-shadow: skyblue 2px 2px 2px;
+}
+
+
+
+.member {
+    background: skyblue;
+    border-radius: 15px;
+    width: 250px;
+    padding: 20px;
+    box-shadow: 0 4px 15px black;
+
+
+
+}
+
+.member:hover {
+
+    box-shadow: 0 6px 25px blue;
+}
+
+.member img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.member h3 {
+    margin-top: 15px;
+    color: navy;
+
+}
+
+.member p {
+    font-size: 16px;
+    color: black;
+}
+
+#contact {
+    
+    color: white;
+    padding: 60px 20px;
+    border-radius: 50px;
+    box-shadow: 0px 5px 20px black;
+}
+
+#contact p {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: navy;
+}
+
+.contact-btn {
+    background: navy;
+    color: white;
+    
+    padding: 12px 25px;
+    border-radius: 25px;
+    box-shadow: black 0px 4px 10px;
+
+    
+
+}
+
+.contact-btn:hover {
+    background: navy;
+    color: white;
+    box-shadow: 10px 4px 5px black;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    border-top-left-radius: 50px; 
+    border-bottom-left-radius: 50px; 
+    border-bottom-right-radius: 50px; 
+    border-top-right-radius: 50px;
+    box-shadow: 0px -2px 10px black;
+}
+
+
+
+#q {
+    font-weight: bold;
+}
+.team-container {
+    padding: 20px;
+}
+#contact h2 {
+    text-shadow: white 2px 2px 2px;
+}
